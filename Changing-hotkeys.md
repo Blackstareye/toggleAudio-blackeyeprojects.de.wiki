@@ -1,3 +1,5 @@
+## Using Gsettings 
+
 get the hotkeys with:
 
 ```sh
