@@ -27,7 +27,7 @@ It's also possible to use `dconf-editor`. But until now there is a [bug](https:/
 Thanks to [jtaala](https://github.com/jtaala) there is a workaround:
 
 ```sh
-GSETTINGS_SCHEMA_DIR=::/home/blackeye/.local/share/gnome-shell/extensions/toggleAudio@blackeyeprojects.de/schemas dconf-editor
+GSETTINGS_SCHEMA_DIR=::$HOME/.local/share/gnome-shell/extensions/toggleAudio@blackeyeprojects.de/schemas dconf-editor
 ```
 
 then you can edit the hotkeys:
