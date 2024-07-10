@@ -47,7 +47,7 @@ Numpad `-`:                KP_Subtract
 
 ## Using Dconf-editor
 
-It's also possible to use `dconf-editor`. But until now there is a bug in `dconf-editor` which causes dconf to crash without the workaround.
+It's also possible to use `dconf-editor`. But until now there is a [bug](https://github.com/paperwm/PaperWM/issues/887) in `dconf-editor` which causes dconf to crash without the workaround.
 
 Thanks to [jtaala](https://github.com/jtaala) there is a workaround:
 
