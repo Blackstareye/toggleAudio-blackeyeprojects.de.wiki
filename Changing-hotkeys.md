@@ -44,3 +44,25 @@ Numpad multiply (Asterisk):KP_Multiply
 Numpad number key(s):      KP_1
 Numpad `-`:                KP_Subtract
 ```
+
+## Using Dconf-editor
+
+It's also possible to use `dconf-editor`. But until now there is a bug in `dconf-editor` which causes dconf to crash without the workaround.
+
+Thanks to [jtaala](https://github.com/jtaala) there is a workaround:
+
+```sh
+GSETTINGS_SCHEMA_DIR=::/home/blackeye/.local/share/gnome-shell/extensions/toggleAudio@blackeyeprojects.de/schemas dconf-editor
+```
+
+then you can edit the hotkeys:
+
+click on setting:
+
+![grafik](https://github.com/Blackstareye/toggleAudio-blackeyeprojects.de/assets/33430997/2863733c-f3b0-4afe-97d5-9d578ee9b6c0)
+
+edit hotkey:
+
+![grafik](https://github.com/Blackstareye/toggleAudio-blackeyeprojects.de/assets/33430997/ead28f81-a6c9-4648-9035-3b5410da1057)
+
+
