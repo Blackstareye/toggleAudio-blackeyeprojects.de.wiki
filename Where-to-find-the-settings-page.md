@@ -7,3 +7,7 @@ Install Extensionmanager through Gnome Shop or use Flathub (https://flathub.org/
 In the list of extensions, you see an entry `Toggle Headphone`. Click the cog symbol next to it to **open the setting page** as shown in the screenshot.
 
 From there you can change any settings as you like.
+
+For further instructions and information follow the general instructions from itsfoss.com
+
+https://itsfoss.com/gnome-shell-extensions/#what-is-a-gnome-shell-extension
